@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows-1c1c23?style=flat-square" />
-  <img src="https://img.shields.io/badge/version-v2.7.12-c8ff4d?style=flat-square&labelColor=1c1c23" />
+  <img src="https://img.shields.io/badge/version-v2.8.0-c8ff4d?style=flat-square&labelColor=1c1c23" />
   <img src="https://img.shields.io/badge/license-Proprietary-c8ff4d?style=flat-square&labelColor=1c1c23" />
   <img src="https://img.shields.io/badge/made%20by-brenu-1c1c23?style=flat-square" />
 </p>
@@ -35,24 +35,28 @@ Velo started because playing MIDI meant using software that looked like it was w
 > - Antivirus deleted a file → restore it from quarantine (usually `Velo\_internal\pythonnet\runtime\Python.Runtime.dll`) and add the Velo folder as an exception
 > - Still blocked → right-click the `.zip` → **Properties** → tick **Unblock** → extract again
 
+## Velo 2.8.0
+
+Something I wanted for a while: Velo can set up its own MIDI port now.
+
+- **Set up Velo port.** In MIDI Output, one click installs loopMIDI and makes a port called Velo. Windows asks once, and you never see loopMIDI's window. From then on it starts with Velo. If you already use loopMIDI, Velo just finds it.
+- You can **draw your own velocity curve**. Pick the pen in Settings > Playing (or in MIDI → Keys), hold and draw. It doesn't have to be neat, Velo smooths out the shakes.
+- Or start from one of six shapes: Linear, Soft, Lift, Exponential, S-curve and Even.
+- Velo was only using 17 of the game's 32 velocity levels. It uses all 32 now, so there's a lot more between soft and loud.
+- In Free play the arrow keys change the octave, and the computer keyboard got a **Wave** mode where the force rises and falls by itself.
+- Settings > Playing is split into three groups, so things are easier to find.
+
 ## Velo 2.7.12
 
 - MIDI Output now sends your notes to a port that reaches other programs, like loopMIDI, instead of Windows' built-in synth. If your port isn't open, Velo tells you.
 - I tested it with PianoGlow's MIDI test on the web (pianoglow.com/test): Velo through loopMIDI showed "Your MIDI works!".
 
-## Velo 2.7.11
-
-A fix for stream mode.
-
-- With **Hide from screen recordings** on, pressing your Show/Hide Velo key could bring Velo back as a black box in OBS or Discord. It stays invisible to recordings now, every time it comes back.
-
-Thanks streamproofer for reporting it, and for waiting!
-
 ## Earlier releases
 
 <details>
-<summary><b>What landed in v2.7.10 → v1.8</b></summary>
+<summary><b>What landed in v2.7.11 → v1.8</b></summary>
 
+- **v2.7.11** — with Hide from screen recordings on, Velo no longer comes back as a black box in OBS or Discord after the Show/Hide key. Thanks streamproofer.
 - **v2.7.10** — the **All** library (one search, every library), listen before you download, covers drawn from the notes for songs without one, and Online Sequencer search works again.
 - **v2.7.9** — songs have **parts** (marks on the seek bar, guessed from the notes if the MIDI has none), **Fix mistakes** in Random Fail, wrong notes land next to the right key, and the sustain pedal comes back right away after jumping into a song. Fix mistakes was Sazuo's idea.
 - **v2.7.8** — **Keep playing** (the next song starts on its own, with the gap or overlap you pick) and a new Expression mode, **Bass**.
