@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows-1c1c23?style=flat-square" />
-  <img src="https://img.shields.io/badge/version-v2.8.0-c8ff4d?style=flat-square&labelColor=1c1c23" />
+  <img src="https://img.shields.io/badge/version-v2.8.1-c8ff4d?style=flat-square&labelColor=1c1c23" />
   <img src="https://img.shields.io/badge/license-Proprietary-c8ff4d?style=flat-square&labelColor=1c1c23" />
   <img src="https://img.shields.io/badge/made%20by-brenu-1c1c23?style=flat-square" />
 </p>
@@ -17,6 +17,10 @@
 <p align="center">
   <a href="https://github.com/brenucode/velo-midiplayer/releases/latest"><img src="https://img.shields.io/badge/⬇%20Download%20Velo-c8ff4d?style=for-the-badge&labelColor=1c1c23" /></a>
 </p>
+
+## See it in action
+
+<!-- VIDEO: in GitHub's editor, drag the video file onto this line. GitHub replaces it with a link that plays here. -->
 
 ---
 
@@ -35,6 +39,15 @@ Velo started because playing MIDI meant using software that looked like it was w
 > - Antivirus deleted a file → restore it from quarantine (usually `Velo\_internal\pythonnet\runtime\Python.Runtime.dll`) and add the Velo folder as an exception
 > - Still blocked → right-click the `.zip` → **Properties** → tick **Unblock** → extract again
 
+## Velo 2.8.1
+
+Random Fail can slip like a person now.
+
+- New **Like a person** mode. Slips land where you'd actually mess up: fast runs, jumps, big chords. The calm parts stay clean and the melody almost never goes wrong.
+- One slip can pull another, like when you get rattled for a second.
+- **Slow down** makes the hardest parts drag a bit, like someone trying to keep up. Pick how much, from 0 to 30%.
+- Timing slips used to be barely there in fast parts. Now they show up where the playing gets hard.
+
 ## Velo 2.8.0
 
 Something I wanted for a while: Velo can set up its own MIDI port now.
@@ -46,16 +59,12 @@ Something I wanted for a while: Velo can set up its own MIDI port now.
 - In Free play the arrow keys change the octave, and the computer keyboard got a **Wave** mode where the force rises and falls by itself.
 - Settings > Playing is split into three groups, so things are easier to find.
 
-## Velo 2.7.12
-
-- MIDI Output now sends your notes to a port that reaches other programs, like loopMIDI, instead of Windows' built-in synth. If your port isn't open, Velo tells you.
-- I tested it with PianoGlow's MIDI test on the web (pianoglow.com/test): Velo through loopMIDI showed "Your MIDI works!".
-
 ## Earlier releases
 
 <details>
-<summary><b>What landed in v2.7.11 → v1.8</b></summary>
+<summary><b>What landed in v2.7.12 → v1.8</b></summary>
 
+- **v2.7.12** — MIDI Output sends your notes to a port that reaches other programs, like loopMIDI, instead of Windows' built-in synth, and tells you when that port isn't open.
 - **v2.7.11** — with Hide from screen recordings on, Velo no longer comes back as a black box in OBS or Discord after the Show/Hide key. Thanks streamproofer.
 - **v2.7.10** — the **All** library (one search, every library), listen before you download, covers drawn from the notes for songs without one, and Online Sequencer search works again.
 - **v2.7.9** — songs have **parts** (marks on the seek bar, guessed from the notes if the MIDI has none), **Fix mistakes** in Random Fail, wrong notes land next to the right key, and the sustain pedal comes back right away after jumping into a song. Fix mistakes was Sazuo's idea.
@@ -67,7 +76,7 @@ Something I wanted for a while: Velo can set up its own MIDI port now.
 - **v2.7.3** — the animated background stopped juddering. It stepped on a fixed clock and jumped up to 2.4 px a step; it now paces itself by how far the layer actually moved. Henrique noticed it.
 - **v2.7.2 — all Practice.** Arrange came back when you play with a MIDI keyboard (switching Input to MIDI used to strand you on Faithful, the hardest one), finishing a sheet actually finishes it, the MIDI output got a heading so the ports stopped looking like more instruments, and **Practice sharps: Shift or No Shift**. Almost all of it came from Yami, who kept picking at Practice until it made sense.
 - **v2.7.1 — fixes:** chords stopped rolling (sending the velocity level was splitting them apart), **Reset Velo** in Settings, sound off finally silent everywhere, the letter sheet keeping its colours through **Save**, Practice reaching a MIDI port, and the console no longer going quiet while Velo's own window is in front.
-- **v2.7.0 — two hands, one of them yours.** Play one hand and let Velo play the other; save your whole setup as a **Config** and share it with a code; Velo learned to read **your keyboard's layout** instead of assuming a US one (on a German keyboard the autoplayer had been sending y and z swapped, in every build, for everyone); **Practice can play out through a MIDI port**; **Transcribe** became a tab; Settings was rebuilt into five tabs. It also stopped eating a whole CPU core while sitting idle. From this version on, **Windows is the only platform** — see the Linux and macOS sections.
+- **v2.7.0 — two hands, one of them yours.** Play one hand and let Velo play the other; save your whole setup as a **Config** and share it with a code; Velo learned to read **your keyboard's layout** instead of assuming a US one (on a German keyboard the autoplayer had been sending y and z swapped, in every build, for everyone); **Practice can play out through a MIDI port**; **Transcribe** became a tab; Settings was rebuilt into five tabs. It also stopped eating a whole CPU core while sitting idle. From this version on, **Windows is the only platform**.
 - **v2.6.2** — the Practice play key sounds on Practice's own piano, three MuseScore import bugs fixed, and the floating helpers stop showing through on Linux.
 - **v2.6.1** — searching the library bar stopped skipping playback: seeking asked for a note and got silence, because the engine read the jump forward as being late.
 - **v2.6.0 — MuseScore, straight into your library.** Search a song or paste a score link and it's yours, no browser and no account. Track muting stopped hiding until after Play, a recording-friendly mode for capture cards that record a black window, five separate causes of visualizer stutter fixed, macOS hotkeys rebuilt.
@@ -87,18 +96,26 @@ Something I wanted for a while: Velo can set up its own MIDI port now.
 ## Screenshots
 
 <p align="center">
-  <img src="docs/player.png" alt="Velo — the Player, with the live mini-stage" width="100%" /><br/>
-  <sub><b>Player</b> — the mini-stage runs while the song plays.</sub>
+  <img src="docs/player.png" alt="Velo — the Player, playing a song with the mini-stage" width="100%" /><br/>
+  <sub><b>Player</b> — the song, its parts on the seek bar, and the mini-stage running while it plays.</sub>
 </p>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/appearance.png" alt="Appearance settings" /><br/><sub><b>Appearance</b> — recolour the whole app, and rebind anything.</sub></td>
     <td width="50%" valign="top"><img src="docs/sheet.png" alt="Practice — Sheet mode" /><br/><sub><b>Practice · Sheet</b> — the song as letters you can play.</sub></td>
+    <td width="50%" valign="top"><img src="docs/practice.png" alt="Practice — Rhythm mode" /><br/><sub><b>Practice · Rhythm</b> — score, combo and a life bar; the notes fall onto the keys as you play.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="docs/practice.png" alt="Practice — Rhythm mode" /><br/><sub><b>Practice · Rhythm</b> — notes fall onto the keys; hit them in time.</sub></td>
+    <td width="50%" valign="top"><img src="docs/hub.png" alt="MIDI Hub — searching every library" /><br/><sub><b>MIDI Hub</b> — every library in one search, and a listen before you download.</sub></td>
     <td width="50%" valign="top"><img src="docs/stage.png" alt="Stage mode" /><br/><sub><b>Stage</b> — fullscreen, for streaming.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/playing.png" alt="Settings — Playing, with Random Fail set to Like a person" /><br/><sub><b>Settings · Playing</b> — Random Fail slipping like a person, and how much the hard parts slow down.</sub></td>
+    <td width="50%" valign="top"><img src="docs/compose.png" alt="Compose — the piano-roll editor" /><br/><sub><b>Compose</b> — record, paste a sheet, import a MIDI or draw it.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/appearance.png" alt="Appearance settings" /><br/><sub><b>Appearance</b> — recolour the whole app, and rebind anything.</sub></td>
+    <td width="50%" valign="top"><img src="docs/configs.png" alt="Configs" /><br/><sub><b>Configs</b> — your whole setup under one name, to keep or share.</sub></td>
   </tr>
 </table>
 
@@ -110,13 +127,13 @@ Everything below grew around that.
 
 ### Playing
 
-The Player has a queue, playlists that keep their own order, speed control, and hotkeys that work with Velo minimized — because you're going to be inside a game, not looking at it. A **floating mini-player** stays on top of the game, and **Select Music** jumps to any queued song without leaving what you're doing. You can bind a single song to a key and trigger it from anywhere.
+The Player has a queue you can sort, playlists that keep their own order, speed control, and hotkeys that work with Velo minimized — because you're going to be inside a game, not looking at it. A **floating mini-player** stays on top of the game, and **Select Music** jumps to any queued song without leaving what you're doing. You can bind a single song to a key and trigger it from anywhere. **Keep playing** starts the next song on its own, with the gap or overlap you pick, and songs show their **parts** as marks on the seek bar so you can jump straight to the chorus.
 
 Three things exist because the song rarely fits the keyboard as written:
 
 - **Arrange** (Faithful · Balanced · Easy) decides how much of a chord survives. Faithful is the real song, and some of it can't be pressed on a QWERTY keyboard at all.
 - **Fold range** pulls notes that fall off the ends of the keyboard back into reach instead of dropping them silently, and **Auto-fit key** moves the whole song into a key that fits.
-- **Expression** takes the dynamics out of the music itself, since most MIDI files have none — which is why playback can sound like a list being read out loud.
+- **Expression** takes the dynamics out of the music itself, since most MIDI files have none — which is why playback can sound like a list being read out loud. The **velocity curve** decides how hard the notes land: pick a shape, or draw your own.
 
 And two that exist because things go wrong:
 
@@ -138,7 +155,7 @@ There's a **section trainer** for the part that's beating you: pick the bars, an
 
 ### Getting songs
 
-**MIDI Hub** searches four libraries from inside Velo — nanoMIDI, Online Sequencer, BitMidi, and **MuseScore**, where you can search or paste a score link and it lands in your library with no browser and no account. **Velo Scan** finds the MIDI files already sitting on your PC and imports them grouped by folder, without duplicates, and it can put them back where they came from months later.
+**MIDI Hub** searches four libraries from inside Velo — nanoMIDI, Online Sequencer, BitMidi, and **MuseScore**, where you can search or paste a score link and it lands in your library with no browser and no account. **All** searches every one of them at once, and you can listen to a song before you download it. **Velo Scan** finds the MIDI files already sitting on your PC and imports them grouped by folder, without duplicates, and it can put them back where they came from months later.
 
 **Transcribe** is a tab now: hand it audio or a link and it comes back as a MIDI. It shares a queue with the Discord bot and the website, so a job you start in one place shows up in the others.
 
@@ -148,7 +165,7 @@ There's a **section trainer** for the part that's beating you: pick the bars, an
 
 ### Looking good while you do it
 
-**Stage** drops the notes onto a fullscreen piano that plays as they cross, with wallpapers, glow, particles and colours you pick. **Stream mode** hides Velo from OBS, screen-share and screenshots while you can still see it, so your capture stays clean. **Humanize** adds chord roll, timing wander and rubato when the exactness starts sounding mechanical.
+**Stage** drops the notes onto a fullscreen piano that plays as they cross, with wallpapers, glow, particles and colours you pick. **Stream mode** hides Velo from OBS, screen-share and screenshots while you can still see it, so your capture stays clean. **Humanize** adds chord roll, timing wander and rubato when the exactness starts sounding mechanical. **Random Fail** goes further and slips on purpose — wrong keys and stumbles in time, either spread evenly or **like a person**, where the playing gets hard — and **Fix mistakes** makes it stop, go back and play the passage right.
 
 ### Sound
 
@@ -173,6 +190,8 @@ Also here: drum playback, **MIDI → Keys** (a controller becomes a keyboard in 
 | `F5` | Slow down |
 | `F6` | Previous track |
 | `F7` | Next track |
+| `F8` | Cycle play style (Faithful · Balanced · Easy) |
+| `F9` | Mini-player |
 | `Ctrl+Alt+P` | Panic — let go of every key |
 
 All of them are rebindable in Settings, and they work with Velo minimized. Mouse buttons M4/M5 count as keys.
@@ -185,7 +204,7 @@ Open a `.mid` in the Player (or drag one onto the window), keep the game focused
 
 At the top of the Player you choose between **QWERTY** and **MIDI Output**. QWERTY types the letters, which is what in-game pianos read. MIDI Output sends real notes with velocity and sustain to a port.
 
-**Sending MIDI to another program on the same PC.** A MIDI port normally goes to hardware, so reaching a program running next to Velo needs a virtual cable — the same idea as VB-CABLE for audio. Install **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**, create a port, and pick it under *Output device*. Anything that reads MIDI input sees Velo as a keyboard plugged into the PC.
+**Sending MIDI to another program on the same PC.** A MIDI port normally goes to hardware, so reaching a program running next to Velo needs a virtual cable — the same idea as VB-CABLE for audio. Under *Output device*, press **Set up Velo port**: Velo installs **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)** (by Tobias Erichsen), makes a port called **Velo** and picks it. Windows asks once, loopMIDI's window never shows, and from then on the port starts with Velo. If you already use loopMIDI, Velo finds it. Anything that reads MIDI input sees Velo as a keyboard plugged into the PC.
 
 > Windows' built-in *Microsoft GS Wavetable Synth* is a dead end. It makes sound, but it can't pass the notes on to anything else.
 
@@ -208,9 +227,12 @@ To talk and play at the same time, **VoiceMeeter** mixes your real mic and Velo 
 
 ## Running Velo
 
-Download `Velo-win.zip` from **[Releases](../../releases)**, extract it somewhere normal, and open `Velo.exe`. There's no installer and no Python to set up.
+Download from **[Releases](../../releases)** — either works, and both get new versions from inside Velo with **Update & restart**:
 
-Extract it to Documents or your desktop — **not** Program Files, and not inside OneDrive. Velo's browser engine needs to write next to itself, and in those two places Windows won't let it, which shows up as an app whose windows are all black.
+- **`Velo-Setup-x.y.z.exe`** installs it for you (no admin needed) with a Start menu entry.
+- **`Velo-win.zip`** if you'd rather not install: extract it somewhere normal and open `Velo.exe`.
+
+If you use the zip, extract it to Documents or your desktop — **not** Program Files, and not inside OneDrive. Velo's browser engine needs to write next to itself, and in those two places Windows won't let it, which shows up as an app whose windows are all black.
 
 Needs **Windows 10/11** with the **WebView2 Runtime**, which up-to-date Windows already has.
 
@@ -225,11 +247,9 @@ Velo clears the "downloaded from the internet" mark from its own files on first 
 
 </details>
 
-## Linux and macOS
+## Windows only
 
-Both are **paused as of 2.7.0**, and the honest reason is that everything built since then was only ever verified on Windows — shipping builds nobody has tested isn't better than not shipping them. The last builds that exist are **2.6.2**, still on the [Releases](../../releases) page, and the guides are still here: **[README-LINUX.md](README-LINUX.md)** · **[README-MAC.md](README-MAC.md)**.
-
-If you're on either and want them back, say so on the Discord. What decides it isn't the download numbers, it's whether anyone is there to report what breaks.
+Velo is made for Windows. Linux and macOS builds stopped at **2.6.2**: everything built since then was only ever verified on Windows, and shipping builds nobody has tested isn't better than not shipping them.
 
 ## A companion app
 
