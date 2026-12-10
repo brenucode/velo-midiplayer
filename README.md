@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/platform-Windows-1c1c23?style=flat-square" />
-  <img src="https://img.shields.io/badge/version-v2.8.1-c8ff4d?style=flat-square&labelColor=1c1c23" />
+  <img src="https://img.shields.io/badge/version-v2.8.2-c8ff4d?style=flat-square&labelColor=1c1c23" />
   <img src="https://img.shields.io/badge/license-Proprietary-1c1c23?style=flat-square" />
 </p>
 
@@ -21,14 +21,16 @@ https://github.com/user-attachments/assets/8c1e7992-06d2-4e1e-9ab0-ce812378f96d
 
 I started Velo because playing MIDI meant using software that looked like it was made in 2009. It does a lot more now, but the main thing never changed: open it, pick a song, press play.
 
-## New in 2.8.1
+## New in 2.8.2
 
-Random Fail can slip like a person now.
+A small one, mostly for anyone whose C: drive is always full.
 
-- New **Like a person** mode. Slips land where you'd actually mess up: fast runs, jumps, big chords. The calm parts stay clean and the melody almost never goes wrong.
-- One slip can pull another, like when you get rattled for a second.
-- **Slow down** makes the hardest parts drag a bit, like someone trying to keep up. Pick how much, from 0 to 30%.
-- Timing slips used to be barely there in fast parts. Now they show up where the playing gets hard.
+- **Your data > Move…** puts the whole Velo folder on another drive. Songs, settings, playlists, all of it.
+- The Practice sheet copies and saves in the Virtual Piano format now, one bar per line. It's the same sheet you get from the site and the bot.
+- The Transcribe tab shows that sheet too, and Compose can read one you paste in.
+- You can stop a transcription while it's running.
+
+Move was a request from the server, thanks!
 
 Older versions are [at the bottom](#earlier-releases).
 
@@ -154,8 +156,9 @@ Drop **Arrange** to Balanced or Easy, take one hand at a time with **Hands**, or
 ## Earlier releases
 
 <details>
-<summary><b>v2.8.0 → v1.8</b></summary>
+<summary><b>v2.8.1 → v1.8</b></summary>
 
+- **2.8.1** · Random Fail can slip like a person: slips land on the hard parts, one slip can pull another, and **Slow down** makes the hardest parts drag a bit.
 - **2.8.0** · Velo sets up its own MIDI port, you can draw your own velocity curve, and it uses all 32 of the game's velocity levels instead of 17.
 - **2.7.12** · MIDI Output sends your notes to a port that reaches other programs, like loopMIDI, instead of Windows' built-in synth, and tells you when that port isn't open.
 - **2.7.11** · with Hide from screen recordings on, Velo no longer comes back as a black box in OBS or Discord after the Show/Hide key. Thanks streamproofer.
